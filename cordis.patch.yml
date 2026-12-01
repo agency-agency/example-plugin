@@ -1,0 +1,4 @@
+# One inserted row: the plugin below, under its package name.
+- insert:
+    - id: agency-example-plugin
+      name: agency-example-plugin

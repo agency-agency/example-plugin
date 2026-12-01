@@ -1,0 +1,11 @@
+{
+  "name": "agency-example-plugin",
+  "version": "1.0.0",
+  "description": "The smallest agency plugin: one row that registers one command.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "repository": "github:agency-agency/example-plugin",
+  "peerDependencies": { "@deepseek-ai/cordis": "*" },
+  "agency": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
